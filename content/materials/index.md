@@ -71,3 +71,9 @@ draft: false
 - Topics: algebra: RSA, rings, fields.
 
 - [Notes](../pdf/Week_9.pdf)
+
+### Week 9
+
+- Topics: fields.
+
+- [Notes](../pdf/Week_10.pdf)
