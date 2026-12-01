@@ -72,8 +72,14 @@ draft: false
 
 - [Notes](../pdf/Week_9.pdf)
 
-### Week 9
+### Week 10
 
 - Topics: fields.
 
 - [Notes](../pdf/Week_10.pdf)
+
+### Week 11
+
+- Topics: fields, logic.
+
+- [Notes](../pdf/Week_11.pdf)
