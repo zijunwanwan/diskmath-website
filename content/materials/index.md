@@ -83,3 +83,10 @@ draft: false
 - Topics: fields, logic.
 
 - [Notes](../pdf/Week_11.pdf)
+
+
+### Week 12
+
+- Topics: logics.
+
+- [Notes](../pdf/Week_12.pdf)
